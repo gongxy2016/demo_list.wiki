@@ -1,4 +1,4 @@
-通过AndroidManifest.xml来更改进入对应的demo界面
+tip:通过AndroidManifest.xml来更改进入对应的demo界面
 ### DemoCamera  
 调用系统相机
 ### DemoNetActivity 
