@@ -1,6 +1,7 @@
-  ### DemoCamera  
+通过AndroidManifest.xml来更改进入对应的demo界面
+### DemoCamera  
 调用系统相机
-  ### DemoNetActivity 
+### DemoNetActivity 
 使用okhttp请求网络；使用webvie#w加载url
-  ### DemoSqliteDatabase 
+### DemoSqliteDatabase 
 sqlite数据库案例，调用了基本的增删改查
