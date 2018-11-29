@@ -1,4 +1,11 @@
-tip:通过AndroidManifest.xml来更改进入对应的demo界面
+tip:
+通过AndroidManifest.xml来更改进入对应的demo界面，如下代码放在哪个activity标签下，就是启动对应的activity
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
 ### DemoCamera  
 调用系统相机
 ### DemoNetActivity 
