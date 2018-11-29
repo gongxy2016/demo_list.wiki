@@ -5,4 +5,4 @@
 ### DemoSqliteDatabase 
 sqlite数据库案例，调用了基本的增删改查
 ### DemoMyWidget
-自定义控件demo
+一个简单的自定义控件demo
